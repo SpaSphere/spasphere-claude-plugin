@@ -4,7 +4,7 @@ Run your spa or esthetics business on [SpaSphere](https://spasphere.ai) from a c
 
 ## What it does
 
-Ask Claude to update your services and prices, change your hours, add a closed day, or edit your packages, memberships and treatment plans. It can also turn your marketing automations on or off and show how the business is doing. Claude can build and update your SpaSphere website, write blog posts, and write and schedule email newsletters.
+Ask Claude to update your services and prices, change your hours, add a closed day, or edit your packages and memberships. It can set up email workflows, like a thank-you after a visit, and show how the business is doing. Claude can build and update your SpaSphere website, write blog posts, and write and schedule email newsletters.
 
 The plugin connects Claude to your SpaSphere account through the SpaSphere connector. It adds skills that teach Claude how to work with it: find before changing, show you every change, and wait for your yes.
 
@@ -50,7 +50,7 @@ The plugin sends only what you ask for, through `https://mcp.spasphere.ai/mcp`, 
 
 SpaSphere never sends Claude your client names, contact details, appointment records, intake answers, notes, invoices or payment information. Claude can't take payments, refund, or delete records.
 
-Intake forms, treatment protocols and client imports aren't part of the plugin. Manage them in SpaSphere, where client lists go in under Clients > Import.
+Intake forms, treatment plans, treatment protocols and client imports aren't part of the plugin. Manage them in SpaSphere, where client lists go in under Clients > Import.
 
 SpaSphere logs every change made through Claude, with what changed and when. The plugin itself stores nothing and runs no code on your computer.
 
